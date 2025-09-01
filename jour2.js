@@ -6,9 +6,9 @@
     // 5. onclick : Évènement déclenché lors du clic sur un bouton.
 
     // Récupérer les éléments HTML
-    const originalPriceInput = document.getElementById('originalPrice');
+    const originalPriceInput = document.getElementById('price');
     const discountInput = document.getElementById('discount');
-    const calculateBtn = document.getElementById('calculateBtn');
+    const calculateBtn = document.getElementById('calculate-btn');
     const resultDiv = document.getElementById('result');
 
     // Fonction pour calculer le prix final après remise
